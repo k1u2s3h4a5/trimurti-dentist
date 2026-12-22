@@ -1,0 +1,6 @@
+{
+  "name": "Trimurti Dental Clinic – Dr. Swati Deore, Nashik",
+  "description": "Premium dental clinic website for Trimurti Dental Clinic by Dr. Swati Deore (BDS – GDS, Mumbai) in CIDCO, Nashik with live clinic hours, 24 dental treatments, patient testimonials, gallery, and instant WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
